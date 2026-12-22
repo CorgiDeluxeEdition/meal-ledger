@@ -8,7 +8,7 @@ Meal Ledger
 
 Last updated 2026-12-21
 
-<strong>In short:</strong> your food diary stays on your device. The camera, microphone and speech recognition work only when you scan or speak, Apple Health receives data only if you turn that on, and the developer receives nothing.
+<strong>In short:</strong> your food diary is kept on your device and leaves it only in files you export and in what you choose to add to Apple Health. The camera, microphone and speech recognition work only when you scan or speak, Apple Health receives data only if you turn that on, and the developer receives nothing.
 
 ### What the app uses
 
@@ -18,7 +18,7 @@ Common-food estimates come from a bundled copy of USDA FoodData Central FNDDS 20
 
 ### Camera, label text and voice
 
-Full Access scanning uses the camera only after you choose a scan. You can instead pick one label photo with Apple’s photo picker. Barcode reading, nutrition-label text recognition and spoken-amount transcription run on this device using Apple frameworks. Images, audio and raw transcripts are not uploaded, are not sent to a remote food catalog or server, and are discarded after the draft closes or is cancelled. You can type everything manually instead.
+Full Access scanning uses the camera only after you choose a scan. You can instead pick one label photo with Apple’s photo picker. With Full Access you can also keep a photo with a meal: it is saved on this device without its place data, no number is read from it, and it is copied only into a folder you choose for automatic copies. Barcode reading, nutrition-label text recognition and spoken-amount transcription run on this device using Apple frameworks. Images, audio and raw transcripts are not uploaded, are not sent to a remote food catalog or server, and are discarded after the draft closes or is cancelled. You can type everything manually instead.
 
 ### Apple Health
 
@@ -34,7 +34,9 @@ Apple handles purchases and restores. Private iCloud sync is optional, starts of
 
 You can turn off camera, microphone, speech recognition or Apple Health access in the Settings app, and keep typing entries by hand.
 
-Edit or delete individual entries in the diary. Use <strong>About &amp; Privacy → Delete from this device</strong> to clear the local copy; while Apple Health saving is on, it also removes what was saved there when permission allows. Disabling iCloud sync stops future transfers and leaves existing copies in place; choose the separate iCloud deletion scope to remove linked appearance settings. If that fails, retry using the original iCloud account. Previously exported files and system backups can remain. Remove those separately if needed.
+Edit or delete individual entries in the diary. Use <strong>About &amp; Privacy → Delete from this device</strong> to clear the local copy; while Apple Health saving is on, it also removes what was saved there when permission allows. Disabling iCloud sync stops future transfers and leaves existing copies in place; choose the separate iCloud deletion scope to remove linked appearance settings. If that fails, retry using the original iCloud account. Files you exported earlier stay where you saved them. Remove those separately if needed.
+
+Do not count on an iCloud or computer backup to bring your diary back. Save a backup file before you change or erase your phone.
 
 ### This website and support
 
