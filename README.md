@@ -6,37 +6,53 @@
 
 Meal Ledger
 
-Last updated 2026-12-21
+Last updated 2026-12-23
 
-<strong>In short:</strong> your food diary is kept on your device and leaves it only in files you export and in what you choose to add to Apple Health. The camera, microphone and speech recognition work only when you scan or speak, Apple Health receives data only if you turn that on, and the developer receives nothing.
+<strong>In short:</strong> your food diary is kept on your device. It leaves it only in files and folder copies you choose, in your own private iCloud if you turn on <a href="#icloud-sync">sync</a>, in what you choose to add to Apple Health, and in your device’s own backup if you include it there. The developer receives nothing.
 
-### What the app uses
+### What the app keeps
 
-Meal Ledger stores the foods, diary entries, meal names, dates, servings, goals, appearance choices and local Apple Health export state you create in a local file. It uses them to calculate totals and show history. The developer receives no diary entries. There is no app account, advertising, tracking, analytics or third-party SDK.
+On your device the app keeps what you write: each diary entry with its meal, day, time, time zone and amount, your foods with their barcodes and pictures, recipes, saved meals, pots, goals, photos of meals, your choices in Settings, the folder you picked for copies, and a list of what it wrote to Apple Health. It uses them to add up your days and to show them again. It also counts how often you finished something, so that Apple’s question for a rating comes rarely. A page you left half finished waits for up to seven days. There is no app account, advertising, tracking, analytics or code from other companies.
 
-Common-food estimates come from a bundled copy of USDA FoodData Central FNDDS 2021–2023 (October 2024 CSV). USDA data is public domain; the reference is read offline and nothing is queried at runtime.
+For the widget, Siri and Shortcuts the app keeps a small file on your device: today’s calories, protein, carbs and fat, your calorie goal, the food on today’s plate and what you often eat. Only the app and its own widget can read it, and it is sent nowhere. What you say to Siri is handled by Apple under your Siri settings; the app gets the words.
 
-### Camera, label text and voice
+The food lists come with the app and are searched on your device: USDA FoodData Central, with FNDDS 2021–2023, SR Legacy (April 2018) and Branded Foods (October 2026). They are in the public domain. Nothing is looked up on the internet.
 
-Full Access scanning uses the camera only after you choose a scan. You can instead pick one label photo with Apple’s photo picker. With Full Access you can also keep a photo with a meal: it is saved on this device without its place data, no number is read from it, and it is copied only into a folder you choose for automatic copies. Barcode reading, nutrition-label text recognition and spoken-amount transcription run on this device using Apple frameworks. Images, audio and raw transcripts are not uploaded, are not sent to a remote food catalog or server, and are discarded after the draft closes or is cancelled. You can type everything manually instead.
+### Camera, photos and voice
+
+iOS asks for the camera the first time you scan or take a picture. Barcodes, nutrition labels and the ingredients of a recipe are read on this device, and that picture is not kept. You can choose one photo with Apple’s photo picker instead; the app sees only that one. A picture you keep with a meal or a food is saved on this device without its place data, and no number is read from it. It is copied only into a folder you choose for automatic copies and, if you turn on sync, into your own iCloud.
+
+<strong>Share this month</strong> makes a picture of your month. If you choose Save Image, iOS asks whether the app may add it to Photos. The app cannot see your other photos.
+
+iOS asks for the microphone and for speech recognition the first time you tap <strong>Say it</strong>. What you say is turned into words on this device and never by a server. The sound is not kept.
 
 ### Apple Health
 
-Settings → Apple Health → Save logged nutrition is optional, free and off by default. If you allow it, Meal Ledger writes only the nutrients you choose and authorize, from these 13: calories, protein, carbohydrates, fat, saturated fat, fiber, sugar, sodium, potassium, calcium, iron, vitamin C and vitamin D. It writes them using the entry's consumption time. Access is write only: the app adds what you log and does not ask to read your Health data, because the diary needs nothing from it. Unknown fields are omitted. Samples, drafts, saved-food-only actions, backup imports and unconfirmed estimates are never written. Apple Health stores its own copy according to your Apple settings; turning the option off stops future writes and pending retries, and earlier records remain until removed in Apple Health or with Remove from Apple Health.
+Settings → Apple Health is optional, free and off by default. If you allow it, Meal Ledger writes only the nutrients you choose and allow, from these 13: calories, protein, carbohydrates, fat, saturated fat, fiber, sugar, sodium, potassium, calcium, iron, vitamin C and vitamin D. It writes them with the time of the entry. The app only adds what you log and does not ask to read your Health data. Unknown values and rough guesses are never written. Restoring a backup writes nothing new; what the app had already written is corrected or removed to match it. The app’s own list of what it wrote is left out of your device’s backup, also when you include the diary. Apple Health keeps its own copy under your Apple settings. Turning the option off stops future writes; earlier records stay until you remove them in Apple Health or with <strong>Remove from Apple Health</strong>.
 
-Meal Ledger keeps a record. It is not medical advice. Ask a doctor before changing your diet for a health reason.
+Meal Ledger keeps a record. It gives no medical advice. Ask a doctor before changing your diet for a health reason.
 
 ### Sharing and services
 
-Apple handles purchases and restores. Private iCloud sync is optional, starts off and requires Full Access. Only appearance settings sync through that feature. Goals, foods, meals, entries, calories, nutrients, health records and the diary stay out of app-managed iCloud. The JSON backup you save to a location of your choice includes your diary and goals but never samples. Anyone with that file may be able to read it, and a file provider you select can store its own copy.
+Apple handles purchases and restores. The app puts nothing into iCloud unless you turn on sync (see below). A backup file you save holds your diary, foods, recipes, saved meals, pots and goals, but no photos. The printed week, the picture of the month, the CSV file and the plain text copy hold what they show. Anyone with such a file can read it, and a storage service you choose can keep its own copy.
+
+So that your purchase still counts when Apple’s service does not answer, the app keeps a note of the last purchase Apple confirmed in this device’s keychain: its number and date, and whether it came through your family. The note stays on this device, even after you remove the app, and is deleted when Apple reports a refund.
 
 ### Keeping and deleting data
 
-You can turn off camera, microphone, speech recognition or Apple Health access in the Settings app, and keep typing entries by hand.
+You can turn off camera, microphone, speech recognition or Apple Health access in the Settings app and go on typing.
 
-Edit or delete individual entries in the diary. Use <strong>About &amp; Privacy → Delete from this device</strong> to clear the local copy; while Apple Health saving is on, it also removes what was saved there when permission allows. Disabling iCloud sync stops future transfers and leaves existing copies in place; choose the separate iCloud deletion scope to remove linked appearance settings. If that fails, retry using the original iCloud account. Files you exported earlier stay where you saved them. Remove those separately if needed.
+You can change or delete each entry, food, recipe and pot. A photo you remove waits on the device for 30 days, in case an older backup needs it, and is then deleted. <strong>About &amp; Privacy → Delete all saved data</strong> clears everything on this device at once; with sync the button is called "Delete from this device". While saving to Apple Health is on, it also removes what the app saved there when Health allows. Files you saved earlier stay where you put them. Remove those yourself if you no longer want them.
 
-Do not count on an iCloud or computer backup to bring your diary back. Save a backup file before you change or erase your phone.
+### Optional sync with your own iCloud
+
+Sync is off until you turn it on in Settings, with Full Access. Then your entries, foods, recipes, saved meals, pots, goals and the photos you kept are stored in your own private iCloud, so your devices can bring them together. We cannot see them there. The files also note when something was changed or deleted. Nothing that Apple Health holds is put into it, and the app never reads Apple Health. To tell which device changed what, the app keeps a small note of those times on each device. When you turn sync off, the diary on the device stays, and you choose whether the copy in iCloud goes too. "Delete from this device and iCloud" removes both; if iCloud cannot be reached, the app says so and offers to try again.
+
+Each of your devices writes its own files there. What you delete leaves a device’s files the next time that device syncs. A device you no longer use keeps its last files in your iCloud, and those can still hold the words of something you deleted later on another device. "Delete from this device and iCloud" removes them all.
+
+### Your device’s own backup
+
+It leaves the diary out until you switch on "Include it in this iPhone’s own backup". If you do, Apple’s backup holds it, in your iCloud or on your computer, under Apple’s terms. We never receive it. Without it, save a backup file or keep a copy in a folder before you change or erase your phone.
 
 ### This website and support
 
