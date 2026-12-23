@@ -37,5 +37,3 @@ aside h2{margin-top:0}
 footer{border-top:1px solid var(--line);padding:1.3rem 0 2.5rem;color:var(--light);font-size:.95rem}
 @media(max-width:24rem){header{padding:1rem 0}nav{gap:.85rem}nav a{font-size:.88rem}.brand{font-size:1.05rem}}
 @media print{.hero,aside{background:none;padding:0}.hero,.hero p,.hero .eyebrow,small,.button{color:black}nav,.skip,footer{display:none}}
-.note{margin:1rem 0;padding:.9rem 1.1rem;border-left:3px solid var(--brand);background:var(--well);border-radius:.5rem;color:var(--light)}
-.note strong{color:var(--text)}
